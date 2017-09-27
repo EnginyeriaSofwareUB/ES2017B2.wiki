@@ -18,7 +18,9 @@ Un cop seleccionats els equips, els personatges i les armes passarem a la següe
 4.	Un cop escollit el mapa passem ja al joc. A la pantalla podrem veure la vida dels jugadors (dalt de tot), el mapa, i els jugadors.
 El joc serà un joc per torns, Cada torn tindrà un límit de temps. També disposarem d’una barra d’energia que ens permetrà moure el personatge en el nostre torn per tal de fer els moviments pertinents. Com a màxim podrem disparar 1 cop per torn.
 Com ja hem dit, per a guanyar la partida haurem de fer forà a l’oponent o treure-li tota la vida. 
+
 El mapa es destruirà amb els atacs dels jugadors. Per tot el mapa també trobarem diferents potenciadors que els jugadors podran utilitzar en el seu torn. Per exemple tindrem potenciadors d’armes, recuperadors de vida o energia, etc.
+
 Per tal de disparar primer haurem de seleccionar l’angle amb el qual farem el llançament, i després, la potència d’aquest.
 
 
