@@ -24,6 +24,6 @@ Per tal de disparar primer haurem de seleccionar l’angle amb el qual farem el 
 
 5.	Per últim, ens trobem la pantalla final del joc. Aquesta pantalla la veurem al finalitzar la partida. En aquesta pantalla trobarem estadístiques sobre la partida que siguin interessants, la possibilitat de tornar a jugar o tornar a la pantalla principal.
 
-
-
+![](https://i.imgur.com/KF9lgBc.png)
+![](https://i.imgur.com/kDyPFUh.png)
 
