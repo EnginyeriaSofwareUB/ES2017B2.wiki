@@ -1,9 +1,10 @@
 ![](https://imgur.com/jzyYGCs.png)
 
-Buenas
+- Buenas
 Marlon
 - Tareas se han hecho
 - Buena comunicación entre el equipo
+
 Marc
 - Se han podido realizar todas las tareas a tiempo
 - Buena comunicación con los compañeros
