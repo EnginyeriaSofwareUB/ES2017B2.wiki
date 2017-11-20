@@ -1,4 +1,4 @@
-![](https://imgur.com/g2aPOSV)
+![](https://i.imgur.com/g2aPOSV.png)
 
 # Buenas
 ## Marlon
