@@ -2,7 +2,7 @@
 Som el grup B2 d’Enginyeria del Software i el nostre joc estarà basat en el popular joc de ‘Worms’. Serà un joc 2D sobre un terreny amb jugadors, els quals per tal de guanyar hauran de fer-los fora o eliminar-los del mapa. El joc estarà desenvolupat amb Unity.
 
 ###  Disseny del joc.
-El joc estarà ambientat en la guerra mundial. Per tant ens trobarem un disseny bèl·lic. Per tal de veure els diferents apartats i funcionalitats del joc, veurem pas a pas el que podem fer:
+El joc estarà ambientat en una època atemporal.Per tal de veure els diferents apartats i funcionalitats del joc, veurem pas a pas el que podem fer:
 	
 1.	El primer que ens trobarem serà la pantalla principal del joc. Aquesta pantalla ens permet iniciar una nova partida. Haurem de seleccionar el nombre de jugadors (2 o 4).
 També podrem accedir a la configuració del joc, la qual ens permet desactivar el so (armes i joc), seleccionar l’idioma, entre d’altres (contacte, crèdits, etc).
