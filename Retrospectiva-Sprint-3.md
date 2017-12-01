@@ -5,12 +5,12 @@
 - Implicación para realizar los deily meetings.
 - Mejora notoria con respecto al anterior sprint.
 
-
 ## Marc
 - A diferencia de los anteriores sprints en este se ha conseguido hacer un daily meeting diario, con todo lo que ha conllevado, mejor comunicación y resolución de problemas de inmediato. También cabe destacar que en este sprint se ha mejorado la asignación de las tareas.
 
 ## Marta
 - Aparte totalitario del grupo no veo que hayan muchas cosas buenas que decir. Es decir, sí hemos terminado todas las tareas, pero porque hemos dejado otras a medio hacer o mal hechas. 
+
 ## David
 - Mucha mejor comunicación con los daily meeting
 - Buen trabajo del scrum master estando pendiente, asegurando que el equipo realizara los daily meetings
@@ -52,4 +52,4 @@
 - Pese a haber mejorado posiblemente la planificación de tareas. Que siempre puede ser mejor.
 
 ## Adri
-Hemos mejorado la mayoría de aspectos que hacíamos mal en los anteriores sprints. Así que en principio no veo nada malo a destacar.
+- Hemos mejorado la mayoría de aspectos que hacíamos mal en los anteriores sprints. Así que en principio no veo nada malo a destacar.
